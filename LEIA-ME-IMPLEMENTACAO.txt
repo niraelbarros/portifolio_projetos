@@ -1,0 +1,29 @@
+IMPLEMENTACAO DO PORTFOLIO DARK-TECH
+
+O QUE FOI ALTERADO
+- index.html agora utiliza o layout Dark-Tech, com destaque em azul-ciano.
+- A estrutura original do HTML5 UP Editorial foi mantida como base.
+- assets/css/custom.css concentra as personalizacoes visuais. O arquivo original assets/css/main.css nao foi substituido.
+- projeto-instalacoes.html foi criado como pagina inicial do estudo de caso.
+- index-original.html e index-conteudo-anterior.html preservam copias das versoes anteriores da pagina inicial.
+
+COMO TESTAR LOCALMENTE
+1. Extraia o ZIP.
+2. Abra a pasta no Visual Studio Code.
+3. Instale/ative a extensao Live Server, se ainda nao estiver instalada.
+4. Clique com o botao direito em index.html e escolha Open with Live Server.
+5. Teste tambem a pagina projeto-instalacoes.html e a visualizacao em telas menores.
+
+COMO PUBLICAR NO GITHUB PAGES
+1. Faca backup da versao atual do repositorio.
+2. Copie os arquivos desta pasta para a pasta raiz do repositorio do site.
+3. Mantenha a estrutura assets/ e images/.
+4. Envie as alteracoes para o GitHub.
+5. Aguarde a atualizacao do GitHub Pages e teste os links.
+
+OBSERVACOES
+- O CSS original do template foi preservado; as mudancas visuais estao em assets/css/custom.css.
+- A pagina de estudo de caso esta em desenvolvimento. Ela nao apresenta resultados, imagens reais do dashboard ou indicadores que ainda nao foram validados.
+- A imagem de mapa usada no card e na abertura do estudo de caso e ilustrativa, nao e uma captura do dashboard.
+- O link para o estudo de caso ja esta conectado a projeto-instalacoes.html.
+- Revise os dados de contato antes de publicar caso queira alterar algum canal.

@@ -1,0 +1,97 @@
+<!DOCTYPE HTML>
+<html lang="pt-BR">
+<head>
+    <title>Mapeamento e Geolocalização de Ordens de Serviço | Nirael Barros</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Estudo de caso de análise de dados e Business Intelligence aplicado ao mapeamento e à geolocalização de ordens de serviço." />
+    <meta name="theme-color" content="#080d18" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/custom.css" />
+</head>
+<body id="top" class="is-preload portfolio-dark">
+<div id="wrapper"><div id="main"><div class="inner">
+    <header id="header" class="site-header">
+        <a href="index.html" class="brand"><span class="brand-mark">NB</span><span class="brand-name">NIRAEL BARROS<span class="accent">.</span><small>DATA ANALYTICS & BI</small></span></a>
+        <nav class="main-nav" aria-label="Navegação principal"><a href="index.html#sobre-mim">Sobre</a><a href="index.html#projetos">Projetos</a><a href="index.html#contato" class="nav-contact">Contato <span aria-hidden="true">↗</span></a></nav>
+    </header>
+    <main class="case-study">
+        <section class="case-hero">
+            <a class="back-link" href="index.html#projetos">← Voltar aos projetos</a>
+            <span class="section-kicker">ESTUDO DE CASO / PROJETO 01</span>
+            <h1>Mapeamento e <span class="gradient-text">Geolocalização</span> de Ordens de Serviço</h1>
+            <p class="case-intro">Uma solução de análise de dados para consolidar ordens de serviço, tratar inconsistências de endereços e facilitar a visualização geográfica das instalações.</p>
+            <div class="project-tools"><span>Excel</span><span>Power Query</span><span>BigQuery / SQL</span><span>Power BI</span></div>
+            <div class="case-hero-image"><img src="images/roteirizacao1.jpg" alt="Imagem ilustrativa de mapa e geolocalização"/><span>Imagem ilustrativa do tema geográfico do projeto</span></div>
+        </section>
+
+        <section class="case-section">
+            <span class="section-kicker">01 / CONTEXTO</span>
+            <h2>De onde surgiu o projeto?</h2>
+            <p>Atuei como lojista no programa Siga Antenado, recebendo materiais de instalação e ordens de serviço de duas instaladoras que atendiam minha cidade. Cada instaladora utilizava seu próprio aplicativo, e parte das ordens chegava com endereços incorretos ou sem informações suficientes de localização.</p>
+            <p>Essa situação dificultava a identificação dos locais de atendimento e, em alguns casos, exigia contato com beneficiários que moravam em áreas com acesso limitado à internet e tinham dificuldade para compartilhar sua localização.</p>
+        </section>
+
+        <section class="case-section">
+            <span class="section-kicker">02 / PROBLEMA</span>
+            <h2>O desafio operacional</h2>
+            <div class="case-callout"><strong>Problema central</strong><p>As informações das ordens de serviço estavam distribuídas entre aplicativos diferentes e apresentavam inconsistências de endereço e localização, dificultando a consolidação e o acompanhamento geográfico das instalações.</p></div>
+            <div class="case-points">
+                <article><span>01</span><h3>Bases separadas</h3><p>As duas instaladoras utilizavam aplicativos próprios para registrar e disponibilizar as ordens de serviço.</p></article>
+                <article><span>02</span><h3>Endereços inconsistentes</h3><p>Parte dos registros apresentava endereço incorreto, incompleto ou sem referência suficiente para localizar o beneficiário.</p></article>
+                <article><span>03</span><h3>Dificuldade de localização</h3><p>A ausência de coordenadas ou de uma referência geográfica confiável dificultava o planejamento e o acompanhamento dos atendimentos.</p></article>
+            </div>
+        </section>
+
+        <section class="case-section">
+            <span class="section-kicker">03 / SOLUÇÃO</span>
+            <h2>Como a solução foi estruturada</h2>
+            <p>Foi desenvolvida uma solução utilizando Excel, Power Query, BigQuery e Power BI para reunir as informações das instaladoras, tratar os endereços com apoio de dados públicos do IBGE e acrescentar latitude e longitude aos registros que puderam ser localizados.</p>
+            <div class="process-flow">
+                <div><small>ETAPA 01</small><b>Extração</b><span>Arquivos CSV exportados dos aplicativos de instalação.</span></div>
+                <i>→</i>
+                <div><small>ETAPA 02</small><b>Tratamento</b><span>Consolidação e padronização das informações no Power Query.</span></div>
+                <i>→</i>
+                <div><small>ETAPA 03</small><b>Enriquecimento</b><span>Consultas SQL no BigQuery a dados públicos do IBGE.</span></div>
+                <i>→</i>
+                <div><small>ETAPA 04</small><b>Visualização</b><span>Indicadores e representação geográfica no Power BI.</span></div>
+            </div>
+        </section>
+
+        <section class="case-section">
+            <span class="section-kicker">04 / TECNOLOGIAS</span>
+            <h2>Ferramentas utilizadas</h2>
+            <div class="case-tool-grid">
+                <article><img src="images/excel.jpg" alt="Microsoft Excel"/><div><h3>Microsoft Excel</h3><p>Importação e organização inicial dos arquivos CSV exportados dos aplicativos de instalação.</p></div></article>
+                <article><img src="images/Power-Query.png" alt="Power Query"/><div><h3>Power Query</h3><p>Junção das bases, tratamento dos endereços e separação dos registros que precisavam de revisão manual.</p></div></article>
+                <article><img src="images/bigquery.jfif" alt="Google BigQuery"/><div><h3>BigQuery (SQL)</h3><p>Consultas filtradas à base pública do IBGE para extrair os dados geográficos dos municípios atendidos.</p></div></article>
+                <article><img src="images/power-bi.jpg" alt="Microsoft Power BI"/><div><h3>Power BI</h3><p>Construção de relatórios para acompanhar as instalações e visualizar sua distribuição geográfica.</p></div></article>
+            </div>
+        </section>
+
+        <section class="case-section">
+            <span class="section-kicker">05 / DASHBOARD</span>
+            <h2>Visualização e acompanhamento</h2>
+            <p>O relatório está sendo estruturado para reunir diferentes perspectivas da operação. As capturas finais e a explicação dos indicadores serão adicionadas após a conclusão e validação do dashboard.</p>
+            <div class="dashboard-status-grid">
+                <article><span class="dashboard-index">01</span><h3>Visão geral</h3><p>Acompanhamento consolidado das ordens de serviço e dos principais indicadores operacionais.</p><span class="status-in-progress">Estrutura em desenvolvimento</span></article>
+                <article><span class="dashboard-index">02</span><h3>Análise geográfica</h3><p>Distribuição espacial das instalações, com possibilidade de explorar os registros por localização e situação.</p><span class="status-in-progress">Estrutura em desenvolvimento</span></article>
+                <article><span class="dashboard-index">03</span><h3>Análise financeira</h3><p>Perspectiva financeira para complementar a análise operacional, com indicadores e regras de cálculo a documentar.</p><span class="status-in-progress">Em desenvolvimento</span></article>
+            </div>
+        </section>
+
+        <section class="case-section case-next-steps">
+            <span class="section-kicker">06 / PRÓXIMAS ETAPAS</span>
+            <h2>Documentação e materiais técnicos</h2>
+            <p>Após a finalização do relatório, esta página será complementada com imagens reais do dashboard, definição dos indicadores, principais análises, resultados e recomendações. A documentação técnica e os arquivos do projeto serão disponibilizados no repositório GitHub quando estiverem organizados e revisados.</p>
+            <a href="index.html#projetos" class="button secondary">Voltar ao portfólio <span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+    <footer class="site-footer"><span>© <span id="current-year">2026</span> Nirael Barros</span><span>Estudo de caso em desenvolvimento.</span><a href="#top">Voltar ao topo ↑</a></footer>
+</div></div></div>
+<script src="assets/js/jquery.min.js"></script><script src="assets/js/browser.min.js"></script><script src="assets/js/breakpoints.min.js"></script><script src="assets/js/util.js"></script><script src="assets/js/main.js"></script>
+<script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
+</body></html>
